@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "The Future of AI in Web Development",
+    "speakers": ["Alex Rivera", "Jordan Smith"],
+    "categories": ["AI", "WebDev", "Future"],
+    "duration": "1h",
+    "description": "Explore how generative AI is transforming the landscape of front-end and back-end development."
+  },
+  {
+    "id": 2,
+    "title": "Mastering Microservices with Node.js",
+    "speakers": ["Sarah Chen"],
+    "categories": ["Backend", "Node.js", "Architecture"],
+    "duration": "1h",
+    "description": "A deep dive into building scalable and resilient microservices using the Node.js ecosystem."
+  },
+  {
+    "id": 3,
+    "title": "CSS Beyond the Grid",
+    "speakers": ["Morgan Lee"],
+    "categories": ["CSS", "Frontend", "Design"],
+    "duration": "1h",
+    "description": "Modern layout techniques that go beyond Grid and Flexbox for truly unique web experiences."
+  },
+  {
+    "id": 4,
+    "title": "Securing Your JavaScript Applications",
+    "speakers": ["Jamie Vora", "Casey Wright"],
+    "categories": ["Security", "JavaScript"],
+    "duration": "1h",
+    "description": "Essential security practices every JS developer should know to protect against common vulnerabilities."
+  },
+  {
+    "id": 5,
+    "title": "Performance Optimization at Scale",
+    "speakers": ["Taylor Reed"],
+    "categories": ["Performance", "Optimization"],
+    "duration": "1h",
+    "description": "Strategies for measuring and improving the performance of high-traffic web applications."
+  },
+  {
+    "id": 6,
+    "title": "The Rise of Edge Computing",
+    "speakers": ["Robin Banks"],
+    "categories": ["Edge", "Infrastructure", "Cloud"],
+    "duration": "1h",
+    "description": "Why the future of the web is moving to the edge and what it means for your application architecture."
+  }
+]
