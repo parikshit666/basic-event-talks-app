@@ -61,7 +61,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="time-slot">${formatTime(startTime)} - ${formatTime(endTime)}</div>
                 <div class="content">
                     <h2>${talk.title}</h2>
-                    <p class="speakers">${talk.speakers.join(', ')}</p>
+                    <p class="speakers">
+                        ${talk.speakers.map(s => `<span class="speaker-link">${s}</span>`).join(', ')}
+                    </p>
                     <p class="description">${talk.description}</p>
                     <div class="categories">
                         ${talk.categories.map(cat => `<span class="category-tag">${cat}</span>`).join('')}
@@ -81,12 +83,21 @@ document.addEventListener('DOMContentLoaded', () => {
                 filterTalks();
             });
         });
+
+        // Add event listeners to speaker links
+        document.querySelectorAll('.speaker-link').forEach(link => {
+            link.addEventListener('click', () => {
+                searchInput.value = link.textContent;
+                filterTalks();
+            });
+        });
     }
 
     function filterTalks() {
         const searchTerm = searchInput.value.toLowerCase();
         const filtered = allTalks.filter(talk => 
-            talk.categories.some(cat => cat.toLowerCase().includes(searchTerm))
+            talk.categories.some(cat => cat.toLowerCase().includes(searchTerm)) ||
+            talk.speakers.some(speaker => speaker.toLowerCase().includes(searchTerm))
         );
         renderSchedule(filtered);
     }

@@ -6,6 +6,8 @@ A simple web application to display event talks and sessions. This project uses 
 
 - **Static Frontend**: Serves HTML, CSS, and client-side JavaScript.
 - **REST API**: A simple GET endpoint to fetch talk data.
+- **Multi-Field Search**: Search for talks by **category** or **speaker** name.
+- **Interactive Filtering**: Click on any category tag or speaker name to instantly filter the schedule.
 - **Data-Driven**: Easily update talks by modifying a central JSON file.
 - **Responsive Design**: Built with modern CSS for a clean look.
 
